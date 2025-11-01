@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PlayDesign — Intro</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+<!-- FX canvases -->
+<canvas id="three-canvas"></canvas>
+<canvas id="matrix-canvas"></canvas>
+
+<!-- UI intro -->
+<div class="ui">
+  <div class="brand">PlayDesign</div>
+  <div id="hint" class="hint">Подключи звук — разреши доступ к микрофону</div>
+  <button id="startBtn" class="holo-btn" aria-label="Начать">НАЧАТЬ</button>
+</div>
+
+<!-- HUD -->
+<div id="hud" class="hud hidden" aria-hidden="true">
+  <div class="hud-top">
+    <div class="hud-logo">DEDSEC</div>
+    <button id="hud-close" class="hud-btn">X</button>
+  </div>
+
+  <ul class="hud-list">
+    <li class="hud-item" data-route="home">Главная</li>
+    <li class="hud-item" data-route="projects">Проекты</li>
+    <li class="hud-item" data-route="music">Музыка</li>
+    <li class="hud-item" data-route="contacts">Контакты</li>
+  </ul>
+
+  <div class="hud-footer">
+    <span class="hud-copy">ctOS 2.0</span>
+    <button id="hud-close-footer" class="hud-ghost">Закрыть</button>
+  </div>
+</div>
+
+<button id="hud-open" class="hud-open">≡</button>
+
+<!-- notifications -->
+<div id="notif-container"></div>
+
+<!-- cursor hack -->
+<canvas id="cursor-lines"></canvas>
+<div id="cursor"></div>
+
+<!-- transition flash -->
+<div id="transition" class="transition-layer hidden"></div>
+
+<!-- achievement -->
+<div id="achievement" class="hint" style="opacity:0; position: fixed; top: 80px; left: 50%; transform: translateX(-50%);">
+  Вы открыли новый раздел!
+</div>
+
+<!-- SITE -->
+<div id="site-content" class="site-content hidden">
+  <header class="site-header glass">
+    <h1 class="title">PlayDesign</h1>
+    <p class="subtitle">Digital Experience & Futuristic UI</p>
+  </header>
+
+  <main class="site-main">
+    <section class="card glass neon-hover">
+      <h2>Проект 1</h2>
+      <p>UI/UX + WebGL эффект.</p>
+    </section>
+
+    <section class="card glass neon-hover">
+      <h2>Проект 2</h2>
+      <p>Дизайн + анимации + звук.</p>
+    </section>
+
+    <section class="card glass neon-hover">
+      <h2>Контакты</h2>
+      <p>Связь / Соц сети / Telegram</p>
+    </section>
+  </main>
+</div>
+
+<script type="module" src="/main.js"></script>
+<!-- WD2 WINDOWS PANELS -->
+<div id="wd-panels">
+
+  <div class="wd-window" id="win-about">
+    <div class="win-header">
+      <span>О проекте</span>
+      <button class="win-close">×</button>
+    </div>
+    <div class="win-body">
+      <h2>PlayDesign</h2>
+      <p>Футуристическая платформа UI/UX и Game-Motion. Вдохновлено DedSec, WD2, Cyberpunk.</p>
+    </div>
+  </div>
+
+  <div class="wd-window" id="win-projects">
+    <div class="win-header">
+      <span>Проекты</span>
+      <button class="win-close">×</button>
+    </div>
+    <div class="win-body">
+      <h2>Проекты</h2>
+      <p>Скоро: WebGL world, UI toolkit, interactive sandbox.</p>
+    </div>
+  </div>
+
+  <div class="wd-window" id="win-contacts">
+    <div class="win-header">
+      <span>Контакты</span>
+      <button class="win-close">×</button>
+    </div>
+    <div class="win-body">
+      <h2>Контакты</h2>
+      <p>Telegram / GitHub / Behance</p>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
